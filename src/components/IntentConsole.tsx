@@ -76,10 +76,10 @@ export const IntentConsoleComponent: React.FC<IntentConsoleComponentProps> = ({ 
   const [isExecuting, setIsExecuting] = useState<boolean>(false);
   const [semanticScore, setSemanticScore] = useState<number>(0.98);
   const [aiAnswer, setAiAnswer] = useState<string>(
-    'Executive PatternWorks Synthesis: Led by Co-Founder & CEO Niles Chang, PatternWorks delivers the premier physical-economy back-office agent studio (getpatternworks.com) for Q1 2027 pilot deployments across $50M+ distributors, logistics providers, manufacturers, and UK/US specialist construction contractors operating on 3%–8% net margins. Powered by the 4-stage Email-to-Legacy-ERP architecture with 14ms cached lookup telemetry.'
+    'Executive PatternWorks Synthesis: PatternWorks delivers the premier physical-economy back-office agent studio (getpatternworks.com) for Q1 2027 pilot deployments across $50M+ distributors, logistics providers, manufacturers, and UK/US specialist construction contractors operating on 3%–8% net margins. Powered by the 4-stage Email-to-Legacy-ERP architecture with 14ms cached lookup telemetry.'
   );
   const [citations, setCitations] = useState<Citation[]>([
-    { title: 'CEO Niles Chang & Q1 2027 Pilot Deployments', content: 'Delivering physical-economy back-office automation for $50M+ distributors, logistics, manufacturers, and specialist construction contractors operating on 3%–8% net margins.', relevance_score: 0.99 },
+    { title: 'Q1 2027 Physical-Economy Pilot Deployments', content: 'Delivering physical-economy back-office automation for $50M+ distributors, logistics, manufacturers, and specialist construction contractors operating on 3%–8% net margins.', relevance_score: 0.99 },
     { title: 'Stage 1 & 2: Unstructured Intake & Hybrid Model Router', content: 'Ingesting messy RFQs, Vendor PDFs, Purchase Orders (PO #PW-8841), and Bills of Lading with 14ms cached lookup telemetry vs 420ms uncached.', relevance_score: 0.97 },
     { title: 'Stage 3 & 4: 3-Way Match & Fail-Closed Exception Gate', content: 'Cross-field mathematical validation (Quote vs PO vs Invoice) with Pydantic schemas and <95% confidence human-in-the-loop exception gates before Sage, SAP, or ProEst writes.', relevance_score: 0.95 },
   ]);
@@ -157,7 +157,7 @@ export const IntentConsoleComponent: React.FC<IntentConsoleComponentProps> = ({ 
             relevance_score: typeof cite === 'object' && cite !== null ? (cite?.relevance_score ?? cite?.score ?? (0.98 - idx * 0.02)) : (0.98 - idx * 0.02),
           }))
         : [
-            { title: 'CEO Niles Chang & Q1 2027 Pilots', content: 'Deployments across $50M+ distributors, logistics, manufacturers, and UK/US construction contractors.', relevance_score: 0.98 },
+            { title: 'CEO PatternWorks Core & Q1 2027 Pilots', content: 'Deployments across $50M+ distributors, logistics, manufacturers, and UK/US construction contractors.', relevance_score: 0.98 },
             { title: 'Hybrid Model Router Telemetry', content: '14ms cached lookup telemetry vs 420ms uncached for ambiguous SKU matching.', relevance_score: 0.95 },
             { title: 'Fail-Closed Exception Gate', content: 'Enforcing <95% confidence human-in-the-loop gates before Sage, SAP, or ProEst commits.', relevance_score: 0.92 },
           ];

@@ -120,7 +120,7 @@ export function App() {
         <div className="nav-actions">
           <div className="status-indicator" style={{ background: 'rgba(34, 211, 238, 0.1)', color: '#22d3ee', border: '1px solid rgba(34, 211, 238, 0.3)' }}>
             <span className="status-dot" style={{ backgroundColor: '#22d3ee', boxShadow: '0 0 10px #22d3ee' }} />
-            <span>Niles Chang Pilot Core Active</span>
+            <span>Q1 2027 Pilot Core Active</span>
           </div>
         </div>
       </nav>
@@ -133,7 +133,7 @@ export function App() {
           <div>
             <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
               <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(192, 132, 252, 0.15)', color: '#c084fc', padding: '0.5rem 1.25rem', borderRadius: '30px', border: '1px solid rgba(192, 132, 252, 0.4)', fontSize: '0.85rem', fontWeight: 600, marginBottom: '1rem', textTransform: 'uppercase', letterSpacing: '1px' }}>
-                <Building size={14} /> CEO Niles Chang • Q1 2027 Pilot Deployments (getpatternworks.com)
+                <Building size={14} /> CEO PatternWorks Core • Q1 2027 Pilot Deployments (getpatternworks.com)
               </div>
               <h1 style={{ fontSize: 'clamp(2.3rem, 4.5vw, 3.8rem)', fontWeight: 800, color: '#fff', marginBottom: '1rem', lineHeight: 1.1, textShadow: '0 0 40px rgba(192,132,252,0.4)' }}>
                 PatternWorks — Physical-Economy Back-Office Agent Studio
