@@ -211,12 +211,26 @@ export function App() {
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap', justifyContent: 'center' }}>
           <span style={{ color: '#fff', fontSize: '0.95rem', fontWeight: 600, fontFamily: 'var(--font-sans)' }}>
-            PatternWorks — Physical-Economy Back-Office Agent Studio (getpatternworks.com) • Built for Co-Founder & CEO Niles Chang
+            PatternWorks — Physical-Economy Back-Office Agent Studio (getpatternworks.com) • Built by Rajveer Singh Sethi
           </span>
           <span style={{ color: 'var(--text-secondary)', fontSize: '0.90rem' }}>|</span>
-          <span style={{ color: '#22d3ee', fontSize: '0.9rem', fontWeight: 500 }}>
-            Q1 2027 Pilot Deployments ($50M+ Distributors & Contractors)
-          </span>
+          <a
+            href="https://github.com/rajveersciai-web"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: '#22d3ee', fontSize: '0.9rem', fontWeight: 500, textDecoration: 'none' }}
+          >
+            GitHub
+          </a>
+          <span style={{ color: 'var(--text-secondary)', fontSize: '0.90rem' }}>|</span>
+          <a
+            href="https://www.linkedin.com/in/rajveer-singh-sethi-073783438/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: '#22d3ee', fontSize: '0.9rem', fontWeight: 500, textDecoration: 'none' }}
+          >
+            LinkedIn
+          </a>
         </div>
         <div style={{
           display: 'inline-flex',

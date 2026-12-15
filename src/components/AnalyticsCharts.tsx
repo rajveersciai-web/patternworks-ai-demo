@@ -25,7 +25,7 @@ export const AnalyticsCharts: React.FC<AnalyticsChartsProps> = ({ queryTopic }) 
           <TrendingUp size={22} color="#22d3ee" /> PatternWorks Q1 2027 Pilot Trajectory, Margin Defense & ACV Simulator
         </h2>
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-          Deterministic growth trajectories, ERP ecosystem benchmarking (Sage, SAP, ProEst), and 3%–8% net margin defense simulator for CEO Niles Chang.
+          Deterministic growth trajectories, ERP ecosystem benchmarking (Sage, SAP, ProEst), and 3%–8% net margin defense simulator for $50M+ physical-economy enterprises.
           {queryTopic ? <span style={{ display: 'block', marginTop: '0.3rem', fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: '#22d3ee' }}>Active Intent Focus: "{queryTopic}"</span> : null}
         </p>
       </div>

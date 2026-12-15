@@ -36,7 +36,7 @@ export const PipelineGuardians: React.FC = () => {
       char: '🧮',
     },
     {
-      name: 'Audited MCP & ERP Executioner',
+      name: 'Audited MCP & ERP Executor',
       role: 'Sage, SAP & ProEst Sync',
       desc: 'Executes deterministic Model Context Protocol (MCP) and Computer-Use GUI write actions with full tenant isolation.',
       icon: <Key size={24} color="#f87171" />,

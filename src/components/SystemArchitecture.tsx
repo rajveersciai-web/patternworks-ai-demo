@@ -20,23 +20,23 @@ export const SystemArchitecture: React.FC = () => {
         </h3>
         <div className="pipeline-steps">
           <div className="pipeline-node">
-            <span className="pipeline-node-title">1. Intent Gateway</span>
-            <span className="pipeline-node-sub">TLS 1.3 / OAuth2</span>
+            <span className="pipeline-node-title">1. Unstructured Intake</span>
+            <span className="pipeline-node-sub">RFQs, POs, Bills of Lading</span>
           </div>
           <span className="pipeline-arrow">→</span>
           <div className="pipeline-node">
-            <span className="pipeline-node-title">2. Semantic Vector Match</span>
-            <span className="pipeline-node-sub">FastAPI Embedding Cluster</span>
+            <span className="pipeline-node-title">2. Hybrid Model Router</span>
+            <span className="pipeline-node-sub">Fast Classifier + Frontier LLM</span>
           </div>
           <span className="pipeline-arrow">→</span>
           <div className="pipeline-node">
-            <span className="pipeline-node-title">3. Neural Worker Pool</span>
-            <span className="pipeline-node-sub">Async GPU Orchestrator</span>
+            <span className="pipeline-node-title">3. 3-Way Match Rules</span>
+            <span className="pipeline-node-sub">Pydantic + &lt;95% Exception Gate</span>
           </div>
           <span className="pipeline-arrow">→</span>
           <div className="pipeline-node">
-            <span className="pipeline-node-title">4. Secure Dispatch</span>
-            <span className="pipeline-node-sub">Zero-Trust Audit Log</span>
+            <span className="pipeline-node-title">4. Audited ERP Write</span>
+            <span className="pipeline-node-sub">MCP & Legacy GUI Commit</span>
           </div>
         </div>
       </div>
@@ -48,7 +48,7 @@ export const SystemArchitecture: React.FC = () => {
           </div>
           <h3>Multi-Tenant Isolation</h3>
           <p>
-            Cryptographic tenant partitions ensure zero data leakage across isolated vector memory spaces with dedicated GPU virtualization.
+            Cryptographic tenant partitions ensure zero data leakage across isolated vector memory spaces with deterministic CPU/RAM vector caching and strict tenant isolation.
           </p>
           <div className="arch-metrics">
             <span className="metric-label">Isolation Integrity</span>
