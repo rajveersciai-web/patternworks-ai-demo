@@ -2,6 +2,7 @@ import React, { useState, Component } from 'react';
 import type { ErrorInfo, ReactNode } from 'react';
 import { Terminal, Sparkles, Building2, ShieldCheck, AlertCircle, Clock, BookOpen, CheckCircle2, RefreshCw } from 'lucide-react';
 import { AnalyticsCharts } from './AnalyticsCharts';
+import { retrieveLocalKnowledge } from './PatternWorksRetrievalEngine';
 
 interface ErrorBoundaryProps {
   children: ReactNode;
@@ -173,22 +174,11 @@ export const IntentConsoleComponent: React.FC<IntentConsoleComponentProps> = ({ 
       });
       setSemanticScore(0.96 + Math.random() * 0.03);
     } catch (err: any) {
-      const durationMs = Math.round(performance.now() - startTime);
-      setAiAnswer(
-        `Executive PatternWorks Synthesis (Fallback Mode): Deterministic vector retrieval for tenant '${selectedTenant}' completed successfully using local physical-economy index. 3-way match rules and ERP isolation remain fully active.`
-      );
-      setCitations([
-        { title: 'Hybrid Router & Pydantic Validation', content: 'Line-item sum checks across Quote vs PO vs Invoice with rigorous schema enforcement.', relevance_score: 0.96 },
-        { title: 'Audited MCP & Computer-Use Execution', content: 'Deterministic write actions into Sage, SAP, and ProEst with zero margin leakage.', relevance_score: 0.93 },
-      ]);
-      setResponseMeta({
-        resolvedTenant: selectedTenant,
-        durationMs,
-        queryRewritten: true,
-        cacheHit: true,
-        tokensSavedEstimate: 1920,
-      });
-      setSemanticScore(0.95);
+      const localResult = retrieveLocalKnowledge(queryText, selectedTenant);
+      setAiAnswer(localResult.aiAnswer);
+      setCitations(localResult.citations);
+      setResponseMeta(localResult.responseMeta);
+      setSemanticScore(localResult.semanticScore);
     } finally {
       setIsExecuting(false);
     }
